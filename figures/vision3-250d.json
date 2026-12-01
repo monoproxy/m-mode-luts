@@ -1,0 +1,261 @@
+{
+ "id": "vision3-250d",
+ "name": "Kodak Vision3 250D",
+ "file": "luts/spektrafilm/VISION3-250D-SRGB.cube",
+ "sha256": "8a1cdc48446ebeec64b98cbdb3b12dc3f5b9b416de350c0a1e7f8f54f816b6f7",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    1,
+    1,
+    1
+   ],
+   "luma": 0.4,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 10,
+   "rgb": [
+    2,
+    3,
+    2
+   ],
+   "luma": 1.1,
+   "redMinusBlue": 0,
+   "greenCast": 1
+  },
+  {
+   "input": 25,
+   "rgb": [
+    29,
+    39,
+    37
+   ],
+   "luma": 14.4,
+   "redMinusBlue": -8,
+   "greenCast": 6
+  },
+  {
+   "input": 50,
+   "rgb": [
+    127,
+    127,
+    126
+   ],
+   "luma": 49.7,
+   "redMinusBlue": 1,
+   "greenCast": 0
+  },
+  {
+   "input": 75,
+   "rgb": [
+    184,
+    179,
+    173
+   ],
+   "luma": 70.5,
+   "redMinusBlue": 11,
+   "greenCast": 0
+  },
+  {
+   "input": 90,
+   "rgb": [
+    201,
+    197,
+    187
+   ],
+   "luma": 77.3,
+   "redMinusBlue": 14,
+   "greenCast": 3
+  },
+  {
+   "input": 100,
+   "rgb": [
+    208,
+    204,
+    193
+   ],
+   "luma": 80.1,
+   "redMinusBlue": 15,
+   "greenCast": 4
+  }
+ ],
+ "midSlope": 1.13,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    107,
+    64,
+    34
+   ],
+   "hueShift": 7,
+   "saturation": 66,
+   "luma": 28.0,
+   "lumaChange": -6.5
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    184,
+    146,
+    122
+   ],
+   "hueShift": 5,
+   "saturation": 3,
+   "luma": 59.9,
+   "lumaChange": -2.1
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    82,
+    122,
+    153
+   ],
+   "hueShift": -9,
+   "saturation": 23,
+   "luma": 45.5,
+   "lumaChange": -1.4
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    78,
+    92,
+    37
+   ],
+   "hueShift": -15,
+   "saturation": 59,
+   "luma": 33.5,
+   "lumaChange": -6.0
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    184,
+    113,
+    26
+   ],
+   "hueShift": 4,
+   "saturation": 8,
+   "luma": 47.7,
+   "lumaChange": -6.7
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    139,
+    36,
+    26
+   ],
+   "hueShift": 8,
+   "saturation": 18,
+   "luma": 22.3,
+   "lumaChange": -9.1
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    204,
+    160,
+    37
+   ],
+   "hueShift": -6,
+   "saturation": -6,
+   "luma": 63.0,
+   "lumaChange": -12.9
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    75,
+    128,
+    50
+   ],
+   "hueShift": -21,
+   "saturation": 16,
+   "luma": 43.5,
+   "lumaChange": -5.9
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    16,
+    53,
+    113
+   ],
+   "hueShift": -20,
+   "saturation": 37,
+   "luma": 19.5,
+   "lumaChange": -6.5
+  }
+ ],
+ "colourStrength": 0,
+ "mono": false,
+ "nearest": [
+  {
+   "id": "vision3-500t",
+   "name": "Kodak Vision3 500T",
+   "meanDifference": 6.5
+  },
+  {
+   "id": "ektachrome-e100",
+   "name": "Kodak Ektachrome E100",
+   "meanDifference": 7.8
+  },
+  {
+   "id": "portra-800",
+   "name": "Kodak Portra 800",
+   "meanDifference": 7.9
+  }
+ ]
+}

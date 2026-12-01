@@ -1,0 +1,12 @@
+The change notes of each file in this folder, as in the ZIP of the file on m-mode.cam.
+
+==== TRI-X-400-SRGB.cube ====
+TRI-X 400 — M-MODE LUT
+Source: João Almeida / t3mujinpack, https://github.com/t3mujin/t3mujinpack
+Pinned source commit: 0b421f3e25209ed78253d1724a29cc6255c5e7fe
+Source Hald Git blob: 38819e0ccc04010eca7a8664a1fcae6b76613962
+Source licence: MIT. Keep the complete copyright and permission notice with copies.
+Adaptation: trilinear resampling of the source Hald to a 33³ .cube (red fastest), preserving original RGB samples' encoding and near-monochrome character. Intended for display-referred sRGB input/output, based on the Hald's embedded sRGB profile. No grain or spatial effects.
+2026-11-29: TITLE line and the conversion comment changed. RGB samples unchanged.
+Cube SHA-256: e3d2e65c740aa891a7ca86461d0d2b4cee8ae8ff8ddbe1b700c5815add49e09c
+Independent film-look adaptation. No Kodak affiliation or endorsement. M-MODE device import and photographic appearance not tested for this release.

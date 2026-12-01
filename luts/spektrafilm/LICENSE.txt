@@ -1,0 +1,27 @@
+================================================================================
+                     M-MODE film-look LUTs: licence
+================================================================================
+
+These LUTs are adapted material. M-MODE made them from the spektrafilm film
+profiles by Andrea Volpato:
+https://github.com/andreavolpato/spektrafilm (revision 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc)
+
+What M-MODE changed: each film and print profile pair is baked into one
+33-point sRGB-to-sRGB .cube, with no additional creative grade. CHANGELOG.txt
+in this folder gives the details.
+
+Licence: the LUTs, with M-MODE's changes, are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), the same licence as
+the spektrafilm profiles:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You can use, share and adapt the LUTs, also for commercial work, if you:
+  - credit Andrea Volpato and spektrafilm, with a link to the project;
+  - give the licence or a link to it;
+  - say that you changed the LUTs, if you did;
+  - share your adaptations of the LUTs under CC BY-SA 4.0.
+A photograph or video graded with a LUT is your own work.
+
+There is no warranty. Sections 5 and 6 of the licence apply.
+
+The spektrafilm licence is the file SPEKTRAFILM_LICENSE.txt in this folder, unchanged.

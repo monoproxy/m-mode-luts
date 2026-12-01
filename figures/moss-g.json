@@ -1,0 +1,261 @@
+{
+ "id": "moss-g",
+ "name": "Moss-G",
+ "file": "luts/original/MOSS-G-SRGB.cube",
+ "sha256": "2612747339aef99a325dd04d9e4551af36d8b4c0b7e641d7dc2b4afa226ab9ec",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    1,
+    0,
+    0
+   ],
+   "luma": 0.1,
+   "redMinusBlue": 1,
+   "greenCast": 0
+  },
+  {
+   "input": 10,
+   "rgb": [
+    13,
+    9,
+    5
+   ],
+   "luma": 3.7,
+   "redMinusBlue": 8,
+   "greenCast": 0
+  },
+  {
+   "input": 25,
+   "rgb": [
+    41,
+    37,
+    33
+   ],
+   "luma": 14.6,
+   "redMinusBlue": 8,
+   "greenCast": 0
+  },
+  {
+   "input": 50,
+   "rgb": [
+    110,
+    109,
+    109
+   ],
+   "luma": 42.9,
+   "redMinusBlue": 1,
+   "greenCast": 0
+  },
+  {
+   "input": 75,
+   "rgb": [
+    189,
+    188,
+    185
+   ],
+   "luma": 73.6,
+   "redMinusBlue": 4,
+   "greenCast": 1
+  },
+  {
+   "input": 90,
+   "rgb": [
+    224,
+    223,
+    220
+   ],
+   "luma": 87.5,
+   "redMinusBlue": 4,
+   "greenCast": 1
+  },
+  {
+   "input": 100,
+   "rgb": [
+    239,
+    238,
+    236
+   ],
+   "luma": 93.2,
+   "redMinusBlue": 3,
+   "greenCast": 0
+  }
+ ],
+ "midSlope": 1.25,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    92,
+    56,
+    32
+   ],
+   "hueShift": 7,
+   "saturation": 60,
+   "luma": 24.4,
+   "lumaChange": -10.1
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    187,
+    141,
+    105
+   ],
+   "hueShift": 8,
+   "saturation": 32,
+   "luma": 58.1,
+   "lumaChange": -3.8
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    67,
+    96,
+    127
+   ],
+   "hueShift": -5,
+   "saturation": 26,
+   "luma": 36.2,
+   "lumaChange": -10.6
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    67,
+    85,
+    55
+   ],
+   "hueShift": 6,
+   "saturation": -9,
+   "luma": 31.0,
+   "lumaChange": -8.5
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    200,
+    120,
+    0
+   ],
+   "hueShift": 7,
+   "saturation": 26,
+   "luma": 50.3,
+   "lumaChange": -4.2
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    148,
+    37,
+    0
+   ],
+   "hueShift": 18,
+   "saturation": 45,
+   "luma": 22.6,
+   "lumaChange": -8.8
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    214,
+    205,
+    75
+   ],
+   "hueShift": 6,
+   "saturation": -25,
+   "luma": 77.5,
+   "lumaChange": 1.6
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    74,
+    132,
+    83
+   ],
+   "hueShift": 7,
+   "saturation": -17,
+   "luma": 45.6,
+   "lumaChange": -3.8
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    3,
+    25,
+    92
+   ],
+   "hueShift": -12,
+   "saturation": 55,
+   "luma": 9.8,
+   "lumaChange": -16.3
+  }
+ ],
+ "colourStrength": -1,
+ "mono": false,
+ "nearest": [
+  {
+   "id": "chrome-c",
+   "name": "Chrome-C",
+   "meanDifference": 11.3
+  },
+  {
+   "id": "gold-h",
+   "name": "Gold-H",
+   "meanDifference": 13.2
+  },
+  {
+   "id": "c200",
+   "name": "Fujicolor C200",
+   "meanDifference": 20.8
+  }
+ ]
+}

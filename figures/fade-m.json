@@ -1,0 +1,261 @@
+{
+ "id": "fade-m",
+ "name": "Fade-M",
+ "file": "luts/original/FADE-M-SRGB.cube",
+ "sha256": "3b7fd97df4fb488a0d91e32c9be6df243654cad66a28642c1d629ffa096c2687",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    36,
+    32,
+    37
+   ],
+   "luma": 13.0,
+   "redMinusBlue": -1,
+   "greenCast": -4
+  },
+  {
+   "input": 10,
+   "rgb": [
+    70,
+    68,
+    71
+   ],
+   "luma": 26.9,
+   "redMinusBlue": -1,
+   "greenCast": -2
+  },
+  {
+   "input": 25,
+   "rgb": [
+    96,
+    95,
+    96
+   ],
+   "luma": 37.3,
+   "redMinusBlue": 0,
+   "greenCast": -1
+  },
+  {
+   "input": 50,
+   "rgb": [
+    148,
+    142,
+    144
+   ],
+   "luma": 56.3,
+   "redMinusBlue": 4,
+   "greenCast": -4
+  },
+  {
+   "input": 75,
+   "rgb": [
+    200,
+    189,
+    191
+   ],
+   "luma": 75.0,
+   "redMinusBlue": 9,
+   "greenCast": -6
+  },
+  {
+   "input": 90,
+   "rgb": [
+    226,
+    214,
+    217
+   ],
+   "luma": 84.9,
+   "redMinusBlue": 9,
+   "greenCast": -8
+  },
+  {
+   "input": 100,
+   "rgb": [
+    238,
+    226,
+    229
+   ],
+   "luma": 89.8,
+   "redMinusBlue": 9,
+   "greenCast": -8
+  }
+ ],
+ "midSlope": 0.77,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    142,
+    108,
+    91
+   ],
+   "hueShift": 1,
+   "saturation": -12,
+   "luma": 44.6,
+   "lumaChange": 10.1
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    208,
+    157,
+    134
+   ],
+   "hueShift": 0,
+   "saturation": 8,
+   "luma": 65.3,
+   "lumaChange": 3.3
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    111,
+    136,
+    172
+   ],
+   "hueShift": 0,
+   "saturation": -5,
+   "luma": 52.2,
+   "lumaChange": 5.4
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    121,
+    132,
+    106
+   ],
+   "hueShift": -6,
+   "saturation": -48,
+   "luma": 50.2,
+   "lumaChange": 10.7
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    228,
+    140,
+    72
+   ],
+   "hueShift": -3,
+   "saturation": -14,
+   "luma": 60.2,
+   "lumaChange": 5.8
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    199,
+    88,
+    67
+   ],
+   "hueShift": 12,
+   "saturation": -4,
+   "luma": 43.2,
+   "lumaChange": 11.8
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    237,
+    200,
+    104
+   ],
+   "hueShift": -7,
+   "saturation": -35,
+   "luma": 79.0,
+   "lumaChange": 3.0
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    124,
+    166,
+    126
+   ],
+   "hueShift": 0,
+   "saturation": -52,
+   "luma": 60.6,
+   "lumaChange": 11.2
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    52,
+    87,
+    172
+   ],
+   "hueShift": -14,
+   "saturation": 11,
+   "luma": 33.5,
+   "lumaChange": 7.5
+  }
+ ],
+ "colourStrength": -9,
+ "mono": false,
+ "nearest": [
+  {
+   "id": "rose-p",
+   "name": "Rose-P",
+   "meanDifference": 6.3
+  },
+  {
+   "id": "blue-s",
+   "name": "Blue-S",
+   "meanDifference": 25.6
+  },
+  {
+   "id": "cine-g",
+   "name": "Cine-G",
+   "meanDifference": 27.6
+  }
+ ]
+}

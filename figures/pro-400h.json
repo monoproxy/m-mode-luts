@@ -1,0 +1,261 @@
+{
+ "id": "pro-400h",
+ "name": "Pro 400H",
+ "file": "luts/spektrafilm/PRO-400H-SRGB.cube",
+ "sha256": "4b4f15c3271bbb9bbdeec02c1f499647ff13cf2b0697c47a3d6d1e34d3e69971",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    7,
+    14,
+    17
+   ],
+   "luma": 4.8,
+   "redMinusBlue": -10,
+   "greenCast": 2
+  },
+  {
+   "input": 10,
+   "rgb": [
+    7,
+    15,
+    17
+   ],
+   "luma": 5.3,
+   "redMinusBlue": -10,
+   "greenCast": 3
+  },
+  {
+   "input": 25,
+   "rgb": [
+    28,
+    36,
+    33
+   ],
+   "luma": 13.4,
+   "redMinusBlue": -5,
+   "greenCast": 6
+  },
+  {
+   "input": 50,
+   "rgb": [
+    129,
+    130,
+    129
+   ],
+   "luma": 50.8,
+   "redMinusBlue": 0,
+   "greenCast": 1
+  },
+  {
+   "input": 75,
+   "rgb": [
+    190,
+    187,
+    183
+   ],
+   "luma": 73.6,
+   "redMinusBlue": 7,
+   "greenCast": 0
+  },
+  {
+   "input": 90,
+   "rgb": [
+    207,
+    204,
+    199
+   ],
+   "luma": 80.2,
+   "redMinusBlue": 8,
+   "greenCast": 1
+  },
+  {
+   "input": 100,
+   "rgb": [
+    213,
+    210,
+    205
+   ],
+   "luma": 82.5,
+   "redMinusBlue": 8,
+   "greenCast": 1
+  }
+ ],
+ "midSlope": 1.26,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    108,
+    58,
+    33
+   ],
+   "hueShift": 2,
+   "saturation": 70,
+   "luma": 26.3,
+   "lumaChange": -8.3
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    191,
+    150,
+    124
+   ],
+   "hueShift": 5,
+   "saturation": 6,
+   "luma": 61.7,
+   "lumaChange": -0.2
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    81,
+    124,
+    161
+   ],
+   "hueShift": -8,
+   "saturation": 33,
+   "luma": 46.1,
+   "lumaChange": -0.7
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    82,
+    99,
+    38
+   ],
+   "hueShift": -15,
+   "saturation": 63,
+   "luma": 35.6,
+   "lumaChange": -3.8
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    198,
+    115,
+    34
+   ],
+   "hueShift": 1,
+   "saturation": 4,
+   "luma": 49.8,
+   "lumaChange": -4.6
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    150,
+    33,
+    25
+   ],
+   "hueShift": 6,
+   "saturation": 20,
+   "luma": 22.4,
+   "lumaChange": -9.0
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    217,
+    174,
+    45
+   ],
+   "hueShift": -5,
+   "saturation": -9,
+   "luma": 68.3,
+   "lumaChange": -7.6
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    79,
+    145,
+    52
+   ],
+   "hueShift": -20,
+   "saturation": 22,
+   "luma": 48.6,
+   "lumaChange": -0.8
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    20,
+    44,
+    122
+   ],
+   "hueShift": -11,
+   "saturation": 34,
+   "luma": 17.5,
+   "lumaChange": -8.5
+  }
+ ],
+ "colourStrength": 8,
+ "mono": false,
+ "nearest": [
+  {
+   "id": "c200",
+   "name": "Fujicolor C200",
+   "meanDifference": 5.7
+  },
+  {
+   "id": "ultramax-400",
+   "name": "Kodak UltraMax 400",
+   "meanDifference": 7.2
+  },
+  {
+   "id": "portra-800",
+   "name": "Kodak Portra 800",
+   "meanDifference": 7.8
+  }
+ ]
+}

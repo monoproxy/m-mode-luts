@@ -1,0 +1,156 @@
+The change notes of each file in this folder, as in the ZIP of the file on m-mode.cam.
+
+==== PORTRA-400-SRGB.cube ====
+2026-11-18 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Profiles unchanged. Film-negative and print stages baked into a single 33³ cube.
+No spatial grain, halation or blur is represented.
+
+==== PORTRA-160-SRGB.cube ====
+2026-11-18 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Profiles unchanged. Film-negative and print stages baked into a single 33³ cube.
+No spatial grain, halation or blur is represented.
+
+==== PORTRA-800-SRGB.cube ====
+2026-11-18 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Profiles unchanged. Film-negative and print stages baked into a single 33³ cube.
+No spatial grain, halation or blur is represented.
+
+==== VISION3-250D-SRGB.cube ====
+2026-11-18 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Profiles unchanged. Film-negative and print stages baked into a single 33³ cube.
+No spatial grain, halation or blur is represented.
+
+==== VISION3-500T-SRGB.cube ====
+2026-11-18 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Profiles unchanged. Film-negative and print stages baked into a single 33³ cube.
+No spatial grain, halation or blur is represented.
+
+==== GOLD-200-SRGB.cube ====
+2026-11-19 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Gold negative and Portra Endura print baked as single-stage cube. No spatial grain or halation.
+
+==== VELVIA-100-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Velvia 100 slide film scanned directly (io.scan_film), no print stage, baked as a single-stage cube. No spatial grain or halation.
+
+==== EKTACHROME-E100-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Ektachrome E100 slide film scanned directly (io.scan_film), no print stage, baked as a single-stage cube. No spatial grain or halation.
+
+==== KODACHROME-64-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Kodachrome 64 slide film scanned directly (io.scan_film), no print stage, baked as a single-stage cube. No spatial grain or halation.
+
+==== PROVIA-100F-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Provia 100F slide film scanned directly (io.scan_film), no print stage, baked as a single-stage cube. No spatial grain or halation.
+
+==== EKTAR-100-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Ektar 100 negative and Ektacolor Edge print baked as a single-stage cube. No spatial grain or halation.
+
+==== ULTRAMAX-400-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+UltraMax 400 negative and Ektacolor Edge print baked as a single-stage cube. No spatial grain or halation.
+
+==== PRO-400H-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Pro 400H negative and Crystal Archive Type II print baked as a single-stage cube. No spatial grain or halation.
+
+==== SUPERIA-400-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Superia X-TRA 400 negative and Crystal Archive Type II print baked as a single-stage cube. No spatial grain or halation.
+
+==== C200-SRGB.cube ====
+2026-11-27 — Monoproxy Studio
+Derived from spektrafilm by Andrea Volpato
+https://github.com/andreavolpato/spektrafilm
+Licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Modified by Monoproxy Studio: generated 33-point sRGB to sRGB LUT, no additional creative grade.
+Source revision: 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc
+Input exposure remapping disabled (stops_above_midgray=None).
+Fujicolor C200 negative and Crystal Archive Type II print baked as a single-stage cube. No spatial grain or halation.

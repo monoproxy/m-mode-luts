@@ -1,0 +1,17 @@
+M-MODE original looks: licence
+
+Copyright (c) 2026 Monoproxy Studio (M-MODE, https://m-mode.cam).
+
+The LUTs in this folder are original looks. M-MODE made them from colour math.
+They contain no third-party LUT data.
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You can use, share and adapt the LUTs, also for commercial work, if you:
+  - credit M-MODE, with a link to https://m-mode.cam;
+  - give a link to the licence;
+  - say that you changed a LUT, if you did.
+A photograph or video graded with a LUT is your own work. It needs no credit.
+
+There is no warranty. Sections 5 and 6 of the licence apply.

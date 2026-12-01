@@ -1,0 +1,121 @@
+The change notes of each file in this folder, as in the ZIP of the file on m-mode.cam.
+
+==== BLUE-S-SRGB.cube ====
+BLUE-S - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. A bright, soft grade with a pale blue cast and low contrast.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 9b4943e4f075c5d31050a917b62315f60c21094096b20df3d30c4b184aa56d33
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== CINE-G-SRGB.cube ====
+CINE-G - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. A muted grade with green shadows and pale yellow highlights.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 92f5ea35b086db4d69d6a184c813bbdd0f5cb90dbc07f6dd709509b317fea367
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== TEAL-O-SRGB.cube ====
+TEAL-O - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Warm colours move to orange. Cool colours and shadows move to teal.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 4c4333ae5c56e4cd39fef3e8b053a7ad1e224d39ba7e0be49dce4ee11ba88520
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== WARM-Y-SRGB.cube ====
+WARM-Y - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. A yellow cast from shadows to highlights, with quiet blues and firm contrast.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: d16c36403dacc1d17f17b0fe19b0fa74370e2f4cef057eada81fa8361c812e20
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== FADE-M-SRGB.cube ====
+FADE-M - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Matte blacks, low contrast and soft pink highlights.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 3b7fd97df4fb488a0d91e32c9be6df243654cad66a28642c1d629ffa096c2687
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== BLEACH-B-SRGB.cube ====
+BLEACH-B - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. High contrast and low saturation, with silver highlights.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: edad382867a5e442ef59b9817520dc8c1e0f3b42bcd3bde26796891163237aad
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== CHROME-C-SRGB.cube ====
+CHROME-C - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Deep blues, strong colour and hard contrast, in the style of slide film.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 86edb4b577afd77310299fa2300bb6d8f7502ee86e1400810cf9c32527a34a42
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== GOLD-H-SRGB.cube ====
+GOLD-H - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Amber highlights, warm skin and soft brown shadows, as at golden hour.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 581e7add205be123c4d1ba42bebc7cc64ddde1c7c0751fd7beabfc2a9266017a
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== NOIR-K-SRGB.cube ====
+NOIR-K - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Near-black shadows and low saturation, with a cold green-blue cast.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: a617aa0323b7a660c7c86e40601e7b7a73cd6c1da84f8336aa2435ff38fb0fe8
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== ROSE-P-SRGB.cube ====
+ROSE-P - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Pale pink highlights and cyan-green shadows, with low contrast.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 93f671705241601ff5ad24a8744e44b051ce1bae16a73934f320593a064692c0
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== MOSS-G-SRGB.cube ====
+MOSS-G - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Deep forest greens, brown earth and warm skin, with medium contrast.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 2612747339aef99a325dd04d9e4551af36d8b4c0b7e641d7dc2b4afa226ab9ec
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.
+
+==== MONO-W-SRGB.cube ====
+MONO-W - M-MODE LUT
+2026-11-21 - Monoproxy Studio
+Original look. Warm black and white with a sepia split tone.
+Made from colour math in Oklab space: hue attractors, split tone, tone curve and gamut fit.
+No third-party LUT data. 33-point cube, sRGB input and sRGB output, red changes fastest.
+No grain, halation or blur is represented.
+Cube SHA-256: 7b4ff00c8c1636d0e525fed1c5fd75add9fd5fcb157226587c16ccfb094d324a
+Checked on a Mac on five photographs. M-MODE device import is not tested for this release.

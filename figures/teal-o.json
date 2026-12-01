@@ -1,0 +1,261 @@
+{
+ "id": "teal-o",
+ "name": "Teal-O",
+ "file": "luts/original/TEAL-O-SRGB.cube",
+ "sha256": "4c4333ae5c56e4cd39fef3e8b053a7ad1e224d39ba7e0be49dce4ee11ba88520",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    0,
+    1,
+    1
+   ],
+   "luma": 0.2,
+   "redMinusBlue": -1,
+   "greenCast": 0
+  },
+  {
+   "input": 10,
+   "rgb": [
+    0,
+    16,
+    19
+   ],
+   "luma": 5.1,
+   "redMinusBlue": -19,
+   "greenCast": 6
+  },
+  {
+   "input": 25,
+   "rgb": [
+    35,
+    52,
+    54
+   ],
+   "luma": 19.0,
+   "redMinusBlue": -19,
+   "greenCast": 8
+  },
+  {
+   "input": 50,
+   "rgb": [
+    128,
+    127,
+    127
+   ],
+   "luma": 50.0,
+   "redMinusBlue": 1,
+   "greenCast": 0
+  },
+  {
+   "input": 75,
+   "rgb": [
+    207,
+    205,
+    202
+   ],
+   "luma": 80.5,
+   "redMinusBlue": 5,
+   "greenCast": 0
+  },
+  {
+   "input": 90,
+   "rgb": [
+    240,
+    239,
+    237
+   ],
+   "luma": 93.8,
+   "redMinusBlue": 3,
+   "greenCast": 0
+  },
+  {
+   "input": 100,
+   "rgb": [
+    252,
+    252,
+    250
+   ],
+   "luma": 98.7,
+   "redMinusBlue": 2,
+   "greenCast": 1
+  }
+ ],
+ "midSlope": 1.3,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    103,
+    75,
+    55
+   ],
+   "hueShift": 7,
+   "saturation": 14,
+   "luma": 31.1,
+   "lumaChange": -3.4
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    206,
+    163,
+    132
+   ],
+   "hueShift": 6,
+   "saturation": 9,
+   "luma": 66.6,
+   "lumaChange": 4.7
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    84,
+    124,
+    152
+   ],
+   "hueShift": -10,
+   "saturation": 20,
+   "luma": 46.0,
+   "lumaChange": -0.9
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    84,
+    99,
+    53
+   ],
+   "hueShift": -11,
+   "saturation": 23,
+   "luma": 36.2,
+   "lumaChange": -3.3
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    226,
+    136,
+    35
+   ],
+   "hueShift": 3,
+   "saturation": 6,
+   "luma": 57.9,
+   "lumaChange": 3.5
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    167,
+    56,
+    5
+   ],
+   "hueShift": 22,
+   "saturation": 40,
+   "luma": 29.8,
+   "lumaChange": -1.6
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    255,
+    208,
+    135
+   ],
+   "hueShift": -14,
+   "saturation": -46,
+   "luma": 83.5,
+   "lumaChange": 7.5
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    61,
+    150,
+    72
+   ],
+   "hueShift": 5,
+   "saturation": 13,
+   "luma": 49.0,
+   "lumaChange": -0.4
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    1,
+    54,
+    133
+   ],
+   "hueShift": -21,
+   "saturation": 59,
+   "luma": 19.0,
+   "lumaChange": -7.1
+  }
+ ],
+ "colourStrength": 7,
+ "mono": false,
+ "nearest": [
+  {
+   "id": "warm-y",
+   "name": "Warm-Y",
+   "meanDifference": 18.1
+  },
+  {
+   "id": "cine-g",
+   "name": "Cine-G",
+   "meanDifference": 20.3
+  },
+  {
+   "id": "velvia-100",
+   "name": "Velvia 100",
+   "meanDifference": 22.0
+  }
+ ]
+}

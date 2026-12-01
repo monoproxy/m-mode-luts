@@ -1,0 +1,261 @@
+{
+ "id": "ektar-100",
+ "name": "Kodak Ektar 100",
+ "file": "luts/spektrafilm/EKTAR-100-SRGB.cube",
+ "sha256": "85f76bbf19e2f6b928601850a8a5de5cdc1cb497e495490cbf318bea8ec4ff2a",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    16,
+    14,
+    17
+   ],
+   "luma": 5.8,
+   "redMinusBlue": -1,
+   "greenCast": -2
+  },
+  {
+   "input": 10,
+   "rgb": [
+    17,
+    15,
+    18
+   ],
+   "luma": 6.2,
+   "redMinusBlue": -1,
+   "greenCast": -2
+  },
+  {
+   "input": 25,
+   "rgb": [
+    34,
+    33,
+    36
+   ],
+   "luma": 13.0,
+   "redMinusBlue": -2,
+   "greenCast": -2
+  },
+  {
+   "input": 50,
+   "rgb": [
+    130,
+    133,
+    132
+   ],
+   "luma": 51.8,
+   "redMinusBlue": -2,
+   "greenCast": 2
+  },
+  {
+   "input": 75,
+   "rgb": [
+    193,
+    197,
+    199
+   ],
+   "luma": 77.1,
+   "redMinusBlue": -6,
+   "greenCast": 1
+  },
+  {
+   "input": 90,
+   "rgb": [
+    205,
+    208,
+    209
+   ],
+   "luma": 81.4,
+   "redMinusBlue": -4,
+   "greenCast": 1
+  },
+  {
+   "input": 100,
+   "rgb": [
+    209,
+    211,
+    212
+   ],
+   "luma": 82.7,
+   "redMinusBlue": -3,
+   "greenCast": 0
+  }
+ ],
+ "midSlope": 1.55,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    111,
+    49,
+    31
+   ],
+   "hueShift": -4,
+   "saturation": 76,
+   "luma": 23.9,
+   "lumaChange": -10.6
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    202,
+    153,
+    114
+   ],
+   "hueShift": 8,
+   "saturation": 31,
+   "luma": 62.9,
+   "lumaChange": 1.0
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    68,
+    133,
+    180
+   ],
+   "hueShift": -10,
+   "saturation": 66,
+   "luma": 48.0,
+   "lumaChange": 1.2
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    72,
+    87,
+    35
+   ],
+   "hueShift": -14,
+   "saturation": 56,
+   "luma": 31.4,
+   "lumaChange": -8.0
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    197,
+    97,
+    32
+   ],
+   "hueShift": -5,
+   "saturation": 6,
+   "luma": 44.5,
+   "lumaChange": -9.9
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    161,
+    35,
+    28
+   ],
+   "hueShift": 6,
+   "saturation": 20,
+   "luma": 23.9,
+   "lumaChange": -7.5
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    216,
+    168,
+    43
+   ],
+   "hueShift": -7,
+   "saturation": -7,
+   "luma": 66.2,
+   "lumaChange": -9.7
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    64,
+    134,
+    46
+   ],
+   "hueShift": -15,
+   "saturation": 25,
+   "luma": 44.3,
+   "lumaChange": -5.1
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    25,
+    63,
+    146
+   ],
+   "hueShift": -15,
+   "saturation": 32,
+   "luma": 23.8,
+   "lumaChange": -2.2
+  }
+ ],
+ "colourStrength": 16,
+ "mono": false,
+ "nearest": [
+  {
+   "id": "ultramax-400",
+   "name": "Kodak UltraMax 400",
+   "meanDifference": 5.2
+  },
+  {
+   "id": "portra-400",
+   "name": "Kodak Portra 400",
+   "meanDifference": 6.2
+  },
+  {
+   "id": "gold-200",
+   "name": "Kodak Gold 200",
+   "meanDifference": 7.1
+  }
+ ]
+}

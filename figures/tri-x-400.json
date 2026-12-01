@@ -1,0 +1,261 @@
+{
+ "id": "tri-x-400",
+ "name": "Tri-X 400",
+ "file": "luts/t3mujinpack/TRI-X-400-SRGB.cube",
+ "sha256": "e3d2e65c740aa891a7ca86461d0d2b4cee8ae8ff8ddbe1b700c5815add49e09c",
+ "size": 33,
+ "greys": [
+  {
+   "input": 0,
+   "rgb": [
+    6,
+    6,
+    6
+   ],
+   "luma": 2.4,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 10,
+   "rgb": [
+    11,
+    11,
+    11
+   ],
+   "luma": 4.3,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 25,
+   "rgb": [
+    59,
+    59,
+    59
+   ],
+   "luma": 23.3,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 50,
+   "rgb": [
+    155,
+    155,
+    155
+   ],
+   "luma": 60.8,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 75,
+   "rgb": [
+    227,
+    227,
+    227
+   ],
+   "luma": 89.1,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 90,
+   "rgb": [
+    248,
+    248,
+    248
+   ],
+   "luma": 97.2,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  },
+  {
+   "input": 100,
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "luma": 100.0,
+   "redMinusBlue": 0,
+   "greenCast": 0
+  }
+ ],
+ "midSlope": 1.31,
+ "patches": [
+  {
+   "name": "Dark skin",
+   "input": [
+    115,
+    82,
+    68
+   ],
+   "output": [
+    95,
+    95,
+    95
+   ],
+   "hueShift": -18,
+   "saturation": -100,
+   "luma": 37.2,
+   "lumaChange": 2.7
+  },
+  {
+   "name": "Light skin",
+   "input": [
+    194,
+    150,
+    130
+   ],
+   "output": [
+    187,
+    187,
+    187
+   ],
+   "hueShift": -19,
+   "saturation": -100,
+   "luma": 73.4,
+   "lumaChange": 11.5
+  },
+  {
+   "name": "Blue sky",
+   "input": [
+    98,
+    122,
+    157
+   ],
+   "output": [
+    162,
+    162,
+    162
+   ],
+   "hueShift": 144,
+   "saturation": -100,
+   "luma": 63.6,
+   "lumaChange": 16.8
+  },
+  {
+   "name": "Foliage",
+   "input": [
+    87,
+    108,
+    67
+   ],
+   "output": [
+    105,
+    105,
+    105
+   ],
+   "hueShift": -91,
+   "saturation": -100,
+   "luma": 41.0,
+   "lumaChange": 1.6
+  },
+  {
+   "name": "Orange",
+   "input": [
+    214,
+    126,
+    44
+   ],
+   "output": [
+    160,
+    160,
+    160
+   ],
+   "hueShift": -29,
+   "saturation": -100,
+   "luma": 62.6,
+   "lumaChange": 8.2
+  },
+  {
+   "name": "Red",
+   "input": [
+    175,
+    54,
+    60
+   ],
+   "output": [
+    110,
+    110,
+    110
+   ],
+   "hueShift": 3,
+   "saturation": -100,
+   "luma": 43.2,
+   "lumaChange": 11.7
+  },
+  {
+   "name": "Yellow",
+   "input": [
+    231,
+    199,
+    31
+   ],
+   "output": [
+    207,
+    207,
+    207
+   ],
+   "hueShift": -50,
+   "saturation": -100,
+   "luma": 81.4,
+   "lumaChange": 5.4
+  },
+  {
+   "name": "Green",
+   "input": [
+    70,
+    148,
+    73
+   ],
+   "output": [
+    137,
+    137,
+    137
+   ],
+   "hueShift": -122,
+   "saturation": -100,
+   "luma": 53.6,
+   "lumaChange": 4.2
+  },
+  {
+   "name": "Blue",
+   "input": [
+    56,
+    61,
+    150
+   ],
+   "output": [
+    125,
+    125,
+    125
+   ],
+   "hueShift": 123,
+   "saturation": -100,
+   "luma": 49.2,
+   "lumaChange": 23.2
+  }
+ ],
+ "colourStrength": -100,
+ "mono": true,
+ "nearest": [
+  {
+   "id": "blue-s",
+   "name": "Blue-S",
+   "meanDifference": 40.3
+  },
+  {
+   "id": "mono-w",
+   "name": "Mono-W",
+   "meanDifference": 41.6
+  },
+  {
+   "id": "cine-g",
+   "name": "Cine-G",
+   "meanDifference": 43.7
+  }
+ ]
+}
